@@ -28,7 +28,7 @@ header nav ul {
   -webkit-box-pack: center;
       -ms-flex-pack: center;
           justify-content: center;
-  gap: 10px;
+  gap: 10pxgit;
 }
 header nav ul li a {
   color: red;
